@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\itsc\\FileLinq\\file-linq\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B350856-312C-A83E-D282-C81FA24218F9}|file-linq\\file-linq.csproj|c:\\itsc\\filelinq\\file-linq\\file-linq\\simulacro01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B350856-312C-A83E-D282-C81FA24218F9}|file-linq\\file-linq.csproj|solutionrelative:file-linq\\simulacro01.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B350856-312C-A83E-D282-C81FA24218F9}|file-linq\\file-linq.csproj|c:\\itsc\\filelinq\\file-linq\\file-linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B350856-312C-A83E-D282-C81FA24218F9}|file-linq\\file-linq.csproj|solutionrelative:file-linq\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Simulacro01.cs",
+              "DocumentMoniker": "C:\\itsc\\FileLinq\\file-linq\\file-linq\\Simulacro01.cs",
+              "RelativeDocumentMoniker": "file-linq\\Simulacro01.cs",
+              "ToolTip": "C:\\itsc\\FileLinq\\file-linq\\file-linq\\Simulacro01.cs",
+              "RelativeToolTip": "file-linq\\Simulacro01.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T01:19:21.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\itsc\\FileLinq\\file-linq\\file-linq\\Program.cs",
+              "RelativeDocumentMoniker": "file-linq\\Program.cs",
+              "ToolTip": "C:\\itsc\\FileLinq\\file-linq\\file-linq\\Program.cs",
+              "RelativeToolTip": "file-linq\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-18T01:19:05.686Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

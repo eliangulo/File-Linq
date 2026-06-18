@@ -1,0 +1,14 @@
+C:\itsc\FileLinq\file-linq\file-linq\bin\Debug\net10.0\file-linq.exe
+C:\itsc\FileLinq\file-linq\file-linq\bin\Debug\net10.0\file-linq.deps.json
+C:\itsc\FileLinq\file-linq\file-linq\bin\Debug\net10.0\file-linq.runtimeconfig.json
+C:\itsc\FileLinq\file-linq\file-linq\bin\Debug\net10.0\file-linq.dll
+C:\itsc\FileLinq\file-linq\file-linq\bin\Debug\net10.0\file-linq.pdb
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\file-linq.GeneratedMSBuildEditorConfig.editorconfig
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\file-linq.AssemblyInfoInputs.cache
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\file-linq.AssemblyInfo.cs
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\file-linq.csproj.CoreCompileInputs.cache
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\file-linq.dll
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\refint\file-linq.dll
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\file-linq.pdb
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\file-linq.genruntimeconfig.cache
+C:\itsc\FileLinq\file-linq\file-linq\obj\Debug\net10.0\ref\file-linq.dll
